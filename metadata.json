@@ -1,0 +1,5 @@
+{
+  "name": "BaatBuddy",
+  "description": "A WhatsApp-style messaging web app with AI-powered cyberbullying detection. This application provides a safe and smart chatting environment by analyzing messages in real-time to identify and flag potentially harmful content.",
+  "requestFramePermissions": []
+}
